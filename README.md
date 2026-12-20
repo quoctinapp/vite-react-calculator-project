@@ -1,16 +1,36 @@
-# React + Vite
+# Máy tính bỏ túi — React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ứng dụng máy tính bỏ túi viết bằng **React** và dựng bằng **Vite**. Hỗ trợ các phép tính cơ bản với giao diện gọn, quản lý trạng thái bằng React hooks (`useState`).
 
-Currently, two official plugins are available:
+## Tính năng
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Cộng, trừ, nhân, chia và tính liên tiếp.
+- Nhập số thập phân, xoá (C) và hiển thị biểu thức đang nhập.
+- Giao diện phản hồi nhanh (Vite HMR khi phát triển).
 
-## React Compiler
+## Chạy tại máy
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev      # chạy bản phát triển
+npm run build    # đóng gói bản production vào dist/
+npm run preview  # xem thử bản đã build
+```
 
-## Expanding the ESLint configuration
+## Công nghệ
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- ESLint
+
+## Cấu trúc
+
+```
+├── index.html
+├── src/
+│   ├── main.jsx     # điểm vào
+│   ├── App.jsx      # logic và giao diện máy tính
+│   ├── App.css, index.css
+├── public/app_icon.png
+├── package.json, vite.config.js, eslint.config.js
+```
